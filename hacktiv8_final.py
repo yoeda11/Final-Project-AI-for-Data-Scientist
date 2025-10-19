@@ -7,6 +7,8 @@ MESSAGE_ROLE = {
     AIMessage: "assistant",
 }
 
+st.title(":red[Final Project] :blue[ChatBot AI] 💬")
+
 def display_one_message(message):
     role = MESSAGE_ROLE[type(message)]
     with st.chat_message(role):
